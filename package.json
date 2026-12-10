@@ -33,7 +33,7 @@
     "url": "https://github.com/rkdqudtjs1/korea-formatter"
   },
   "devDependencies": {
-    "@babel/cli": "^7.8.4",
+    "@babel/cli": "^8.1.5",
     "@babel/core": "^7.8.6",
     "@babel/preset-env": "^7.8.6"
   }
